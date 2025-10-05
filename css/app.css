@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, Roboto, sans-serif;
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height: 100vh;
+}
+
+.slide {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    scroll-snap-align: start;
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+.slide.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h1,
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.8s ease;
+}
+
+p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    line-height: 1.6;
+    transition: all 1s ease;
+}
+
+/* Градиенты блоков */
+.gradient1 {
+    background: linear-gradient(135deg, #ff7e5f, #fd3a69);
+    color: white;
+}
+
+.gradient2 {
+    background: linear-gradient(135deg, #42e695, #3bb2b8);
+    color: white;
+}
+
+.gradient3 {
+    background: linear-gradient(135deg, #fdb813, #ff6f61);
+    color: white;
+}
+
+.gradient4 {
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+    color: white;
+}
+
+.gradient5 {
+    background: linear-gradient(135deg, #56ab2f, #a8e063);
+    color: white;
+}
+
+.gradient6 {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    color: white;
+}
+
+.hero {
+    background: linear-gradient(135deg, #007aff, #00c6ff);
+    color: white;
+}
