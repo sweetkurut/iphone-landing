@@ -45,38 +45,82 @@ p {
     transition: all 1s ease;
 }
 
-/* Градиенты блоков */
 .gradient1 {
     background: linear-gradient(135deg, #ff7e5f, #fd3a69);
     color: white;
 }
-
 .gradient2 {
     background: linear-gradient(135deg, #42e695, #3bb2b8);
     color: white;
 }
-
 .gradient3 {
     background: linear-gradient(135deg, #fdb813, #ff6f61);
     color: white;
 }
-
 .gradient4 {
     background: linear-gradient(135deg, #6a82fb, #fc5c7d);
     color: white;
 }
-
 .gradient5 {
     background: linear-gradient(135deg, #56ab2f, #a8e063);
     color: white;
 }
-
 .gradient6 {
     background: linear-gradient(135deg, #36d1dc, #5b86e5);
     color: white;
 }
-
 .hero {
     background: linear-gradient(135deg, #007aff, #00c6ff);
     color: white;
+}
+
+@media (max-width: 1200px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 992px) {
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+    p {
+        font-size: 1rem;
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    h2 {
+        font-size: 1.6rem;
+    }
+    p {
+        font-size: 0.95rem;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+    p {
+        font-size: 0.9rem;
+        padding: 0 0.8rem;
+    }
 }
